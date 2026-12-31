@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>The Disney Download</title>
+<link>https://kentmages.github.io/the-disney-download/</link>
+<atom:link href="https://kentmages.github.io/the-disney-download/feed.xml" rel="self" type="application/rss+xml"/>
+<language>en-us</language>
+<description>Weekly news from every Disney resort around the world and Disney Cruise Line, with a focus on Disneyland. Hosted by Trixie with Alex.</description>
+<itunes:author>Trixie</itunes:author>
+<itunes:summary>Weekly news from every Disney resort around the world and Disney Cruise Line, with a focus on Disneyland. Hosted by Trixie with Alex.</itunes:summary>
+<itunes:image href="https://kentmages.github.io/the-disney-download/cover.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:category text="Society &amp; Culture"><itunes:category text="Places &amp; Travel"/></itunes:category>
+<lastBuildDate>Thu, 31 Dec 2026 07:56:40 -0000</lastBuildDate>
+<item>
+<title>The Disney Download — Disneyland Weathers the Storm</title>
+<description>Disneyland stays open through a wild storm week while other parks close, Walt Disney World freezes over, Disney Cruise Line caps a record year, and a look ahead to an April trip: Hyperspace Mountain, Food &amp; Wine, and the Lucas Museum.</description>
+<pubDate>Thu, 31 Dec 2026 07:35:32 -0000</pubDate>
+<enclosure url="https://kentmages.github.io/the-disney-download/2026-12-31.mp3" length="11595508" type="audio/mpeg"/>
+<guid isPermaLink="false">dd-2026-12-31</guid>
+<itunes:duration>9:37</itunes:duration>
+</item>
+</channel>
+</rss>
